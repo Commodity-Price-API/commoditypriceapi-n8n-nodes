@@ -1,0 +1,18 @@
+{
+	"node": "@commoditypriceapi/n8n-nodes-commoditypriceapi.commodityPriceApi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Finance & Accounting", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/Commodity-Price-API/n8n-nodes-commoditypriceapi?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/Commodity-Price-API/n8n-nodes-commoditypriceapi?tab=readme-ov-file"
+			}
+		]
+	}
+}

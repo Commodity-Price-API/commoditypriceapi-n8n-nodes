@@ -1,0 +1,60 @@
+{
+  "name": "@commoditypriceapi/n8n-nodes-commoditypriceapi",
+  "version": "1.0.0",
+  "description": "n8n node for CommodityPriceAPI: live and historical prices of gold, silver, oil, metals, energy and agricultural commodities.",
+  "license": "MIT",
+  "homepage": "https://commoditypriceapi.com",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "commodity prices",
+    "gold price",
+    "silver price",
+    "oil price",
+    "metals",
+    "commoditypriceapi"
+  ],
+  "author": {
+    "name": "CommodityPriceAPI",
+    "email": "info@commoditypriceapi.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Commodity-Price-API/n8n-nodes-commoditypriceapi.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/CommodityPriceApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/CommodityPriceApi/CommodityPriceApi.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.6.4",
+    "eslint": "9.39.5",
+    "prettier": "3.10.3",
+    "release-it": "^21.3.0",
+    "typescript": "6.0.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
